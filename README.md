@@ -1,47 +1,35 @@
-<h1 align="center">
-  hey there 👋 
-</h1>
+# Hi, I'm Lisa 👋
 
-### 🛡️ About Me
-I am a developer transitioning into **Cybersecurity**, leveraging a strong foundation in Full Stack Development to understand and secure complex systems. My focus is on **Application Security**, **Vulnerability Research**, and **Network Defense**.
+**Software engineer building secure software.** MSIT candidate at Carnegie Mellon University Africa, with a BSc in Computer Science from Ashesi University.
 
-- 🔍 **Currently Learning:** OWASP Top 10, Network Penetration Testing, and Linux Hardening.
-- ⚡ **Security Mindset:** I use my development background to understand how apps are built, so I can better understand how they are broken.
-- 📚 **Beyond the Code:** I'm an avid reader and a regular problem-solver on HackerRank and CTF platforms.
+I write code in Python, Java and C/C++, and I focus on **application security**: understanding how software is built so I can find and fix the ways it breaks.
 
----
-
-### 🛠️ Tech Stack & Security Tools
-
-**Languages & Scripting**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
-
-**Defense & Analysis**
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-167EBA?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=nmap&logoColor=white" />
-</p>
+- 🔨 **Building:** web applications and tools in Python and Flask
+- 🛡️ **Securing:** threat modelling, code review and web vulnerability testing (OWASP Top 10)
+- 📚 **Learning:** Hack The Box Penetration Tester path (CPTS) and PortSwigger Web Security Academy
+- 🌍 **Interested in:** secure software for Rwanda's fintech, health and govtech platforms
 
 ---
 
-### 📈 Stats
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lisa-Gihozo&theme=vue-dark&hide_border=true"/>
-</div>
+## Featured projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [Speech-to-text for dyslexic students](https://github.com/Lisa-Gihozo/REPO-NAME) | Fine-tuned a Wav2Vec2 model to a 6% word error rate and built a Flask app to run user testing with dyslexic students in Ghana | Python, Wav2Vec2, Flask, JavaScript |
+| [Open WebUI + Ollama threat model](https://github.com/Lisa-Gihozo/REPO-NAME) | Threat model of a self-hosted AI chat stack, mapped to the OWASP Top 10 for LLM Applications (2026) and MITRE ATLAS, with tested findings and mitigations | Threat Dragon, Docker, Python |
 
 ---
 
-### 🤝 Connect With Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/lisa-gihozo">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
+## Tech stack
+
+**Languages:** Python · Java · C · C++ · SQL · JavaScript · Bash
+
+**Frameworks and tools:** Flask · Odoo · Git · Docker · Linux · MySQL
+
+**Security:** Burp Suite · Wireshark · Nmap · Metasploit · Semgrep
+
+---
+
+## Find me
+
+[LinkedIn](https://www.linkedin.com/in/Lisa-Gihozo) · [Email](mailto:gbikolisa@outlook.com) · [Hack The Box](https://profile.hackthebox.com/profile/019e4b3c-25e1-73be-be68-807cfe583fcd)
