@@ -23,6 +23,8 @@ I write code in Python, Java and C/C++, and I focus on **application security**:
 
 **Languages:** Python · Java · C · C++ · SQL · JavaScript · Bash
 
+**Web:** HTML · CSS · JavaScript · Flask
+
 **Frameworks and tools:** Flask · Odoo · Git · Docker · Linux · MySQL
 
 **Security:** Burp Suite · Wireshark · Nmap · Metasploit · Semgrep
