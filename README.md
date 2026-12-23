@@ -7,7 +7,7 @@ I write code in Python, Java and C/C++, and I focus on **application security**:
 - 🔨 **Building:** web applications and tools in Python and Flask
 - 🛡️ **Securing:** threat modelling, code review and web vulnerability testing (OWASP Top 10)
 - 📚 **Learning:** Hack The Box Penetration Tester path (CPTS) and PortSwigger Web Security Academy
-- 🌍 **Interested in:** secure software for Rwanda's fintech, health and govtech platforms
+- 🌍 **Interested in:** secure software for fintech, health and govtech platforms among others
 
 ---
 
@@ -15,8 +15,7 @@ I write code in Python, Java and C/C++, and I focus on **application security**:
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [Speech-to-text for dyslexic students](https://github.com/Lisa-Gihozo/REPO-NAME) | Fine-tuned a Wav2Vec2 model to a 6% word error rate and built a Flask app to run user testing with dyslexic students in Ghana | Python, Wav2Vec2, Flask, JavaScript |
-| [Open WebUI + Ollama threat model](https://github.com/Lisa-Gihozo/REPO-NAME) | Threat model of a self-hosted AI chat stack, mapped to the OWASP Top 10 for LLM Applications (2026) and MITRE ATLAS, with tested findings and mitigations | Threat Dragon, Docker, Python |
+| [Speech-to-text for dyslexic students](https://github.com/mimi5050/Ashesi-Capstone.git) | Fine-tuned a Wav2Vec2 model to a 6% word error rate and built a Flask app to run user testing with dyslexic students in Ghana | Python, Wav2Vec2, Flask, JavaScript |
 
 ---
 
